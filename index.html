@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family scam safety flyer</title>
+<meta name="claude:search" content="A one-page interactive flyer on spotting scam calls, texts, emails and fake websites, built around Stop, Check, Protect. Readers answer six scam-or-safe scenarios, tick off eight security habits with a saved progress bar, and find steps and Australian contacts for when something goes wrong. Bold safety-notice look in yellow and dark green. Also a cyber safety checklist or phishing awareness handout for family and friends.">
+<meta name="description" content="Stop. Check. Protect. A one-page guide for family and friends on spotting scams, securing accounts and what to do if something goes wrong, with Australian contacts.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Scams are getting harder to spot. These habits still work.">
+<meta property="og:description" content="Six scam-or-safe scenarios, eight habits to tick off, and who to call in Australia if something goes wrong.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a single narrow safety notice, one column, with a high-vis yellow band for the three steps everything else hangs off. */
+:root{
+  --paper:#f2f4ef; --card:#ffffff; --ink:#14211c; --muted:#4c5a54; --line:#cfd6cf;
+  --signal:#ffc21a; --signal-ink:#14211c; --scam:#b3261e; --safe:#1d6b45;
+  --display:"Bricolage Grotesque","Arial Narrow",Arial,sans-serif;
+  --body:"Atkinson Hyperlegible",Verdana,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--paper:#101815;--card:#18231f;--ink:#eef2ec;--muted:#a9b6af;--line:#2f3d37;--scam:#ff8a80;--safe:#7fd6a4}}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#101815;--card:#18231f;--ink:#eef2ec;--muted:#a9b6af;--line:#2f3d37;--scam:#ff8a80;--safe:#7fd6a4}
+@media print{:root,:root[data-theme="dark"],:root:not([data-theme="light"]){color-scheme:light;--paper:#fff;--card:#fff;--ink:#000;--muted:#333;--line:#999;--scam:#b3261e;--safe:#1d6b45}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.55 var(--body)}
+main{max-width:720px;margin:0 auto;padding:28px 18px 48px;display:flex;flex-direction:column;gap:40px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:1.6rem}
+p{margin:0}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:3px;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px var(--signal)}
+.lead{color:var(--muted)}
+.tag{align-self:flex-start;font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:3px 12px;border-radius:999px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.top{display:flex;flex-direction:column;gap:14px}
+.eyebrow{font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(2.1rem,8vw,3.3rem);font-weight:800}
+</style>
+<header class="top">
+  <p class="eyebrow">Family safety notice · Reviewed 11 December 2026</p>
+  <h1>Scams are getting harder to spot. These habits still work.</h1>
+  <p class="lead">Australians reported $2.18 billion in scam losses in 2025. AI now writes scam messages without typos, builds fake websites that look real, and can copy a familiar voice. You don't need to be technical to stay safe. You need three steps and a few habits.</p>
+</header>
+
+<style>
+.steps{background:var(--signal);color:var(--signal-ink);border-radius:14px;padding:22px 20px;display:flex;flex-direction:column;gap:16px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.steps h2{font:700 .85rem/1.3 var(--body);letter-spacing:.08em;text-transform:uppercase}
+.steps ol{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.steps strong{display:block;font:800 2rem/1.1 var(--display)}
+@media (min-width:640px){.steps ol{grid-template-columns:repeat(3,1fr);gap:22px}}
+</style>
+<section class="steps" aria-labelledby="steps-h">
+  <h2 id="steps-h">The three steps taught by Australia's National Anti-Scam Centre</h2>
+  <ol>
+    <li><strong>Stop.</strong> Take your time. Don't hand over money, codes or personal details while you are unsure.</li>
+    <li><strong>Check.</strong> Could the call, message or website be fake? Confirm it using contact details you find yourself.</li>
+    <li><strong>Protect.</strong> If something feels wrong, act fast. Call your bank, then report it.</li>
+  </ol>
+</section>
+
+<style>
+.never{display:flex;flex-direction:column;gap:14px}
+.never ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.never li{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--scam);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.never li span{color:var(--muted)}
+.digits{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0}
+.digits b{font:800 1.5rem/1 var(--display);font-variant-numeric:tabular-nums;background:var(--signal);color:var(--signal-ink);width:1.5em;height:1.9em;display:grid;place-items:center;border-radius:8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.then{background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:14px 16px}
+</style>
+<section class="never" aria-labelledby="never-h">
+  <p class="tag">Stop</p>
+  <h2 id="never-h">Hang up on these five requests</h2>
+  <p class="lead">When they contact you out of the blue, a real bank, telco or government agency will never ask you to:</p>
+  <ul>
+    <li><strong>Read out a one-time code, password or PIN.</strong>
+      <div class="digits" role="img" aria-label="Example of a six-digit code: 4 8 2 9 1 5"><b>4</b><b>8</b><b>2</b><b>9</b><b>1</b><b>5</b></div>
+      <span>A code like this is for you to type in yourself. Someone who rang you has no reason to need it.</span></li>
+    <li><strong>Move your money to a "safe account".</strong> <span>Your money is safe where it is. The new account belongs to the scammer.</span></li>
+    <li><strong>Install an app or let them connect to your phone or computer.</strong> <span>Remote access shows them everything on the device, including your banking.</span></li>
+    <li><strong>Pay with gift cards or cryptocurrency.</strong> <span>These payments are close to impossible to get back, which is why scammers ask for them.</span></li>
+    <li><strong>Act this minute, or face a fine, arrest or a locked account.</strong> <span>A real organisation lets you hang up and call back.</span></li>
+  </ul>
+  <p class="then"><strong>Heard one of these?</strong> Hang up. Find the organisation's number on your card, a bill or its official app, and call it yourself.</p>
+</section>
+
+<style>
+.quiz{display:flex;flex-direction:column;gap:14px}
+.score{font-weight:700;font-variant-numeric:tabular-nums}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.q p.s{font-weight:700}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btns button{font:700 1rem var(--body);padding:10px 22px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;min-width:110px;min-height:44px}
+.btns button:hover,.btns button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.verdict{border-left:5px solid var(--line);padding-left:12px}
+.verdict b{display:block;font-family:var(--display);font-size:1.15rem}
+.verdict.scam{border-color:var(--scam)} .verdict.scam b{color:var(--scam)}
+.verdict.safe{border-color:var(--safe)} .verdict.safe b{color:var(--safe)}
+</style>
+<section class="quiz" aria-labelledby="quiz-h">
+  <p class="tag">Check</p>
+  <h2 id="quiz-h">Scam or safe? Try six.</h2>
+  <p class="lead">Scammers rely on three things: pretending to be someone you trust, rushing you, and stirring up fear or excitement. One defence works against all three. Contact the person or organisation yourself, using a number, app or web address you already have. Never use the link or phone number in the message.</p>
+  <p class="score" id="score" role="status">Tap an answer on each card. 0 of 6 answered.</p>
+
+  <div class="q" data-answer="scam">
+    <p class="s">A caller says they are from your bank's fraud team. Someone is emptying your account right now, they say, and they need the code just texted to you so they can move your money to a safe account.</p>
+    <div class="btns"><button type="button" data-pick="scam">Scam</button><button type="button" data-pick="safe">Safe</button></div>
+    <div class="verdict scam" hidden><b><span class="mark"></span>This is a scam.</b>Your bank will never ask for a code over the phone or tell you to move money to keep it safe. That code is the last lock on your account. Hang up and call the number on the back of your card.</div>
+  </div>
+
+  <div class="q" data-answer="scam">
+    <p class="s">A text says your parcel is on hold and links to a page to pay a $2.95 redelivery fee. The sender shows as "Unverified".</p>
+    <div class="btns"><button type="button" data-pick="scam">Scam</button><button type="button" data-pick="safe">Safe</button></div>
+    <div class="verdict scam" hidden><b><span class="mark"></span>This is a scam.</b>Since July 2026, a text sent under a business name that isn't registered shows as "Unverified". Treat those with extra caution. Don't tap the link. Open the delivery company's app or type its web address yourself. Texts from ordinary mobile numbers carry no label at all, so a missing label proves nothing.</div>
+  </div>
+
+  <div class="q" data-answer="scam">
+    <p class="s">A message arrives from a number you don't know: "Hi Mum, I dropped my phone in the sink. This is my new number. Can you pay a bill for me today? I'll pay you back."</p>
+    <div class="btns"><button type="button" data-pick="scam">Scam</button><button type="button" data-pick="safe">Safe</button></div>
+    <div class="verdict scam" hidden><b><span class="mark"></span>This is a scam.</b>It is known as the "Hi Mum" scam. Ring your child on the number you already have saved, or ask for your family safe word. Never send money until you are certain who is asking.</div>
+  </div>
+
+  <div class="q" data-answer="safe">
+    <p class="s">Your dentist's usual number texts: "Reminder: check-up Tuesday 3 pm. Reply YES to confirm." It matches the appointment in your calendar and has no link.</p>
+    <div class="btns"><button type="button" data-pick="scam">Scam</button><button type="button" data-pick="safe">Safe</button></div>
+    <div class="verdict safe" hidden><b><span class="mark"></span>This one is fine.</b>It matches something you already know, has no link and asks for nothing sensitive. What a message asks you to do matters more than how it looks. If it wanted payment or card details, you would ring the dentist yourself.</div>
+  </div>
+
+  <div class="q" data-answer="scam">
+    <p class="s">A video on social media shows a well-known TV presenter explaining how an AI trading platform made them rich. It promises returns of 30% a month if you sign up today.</p>
+    <div class="btns"><button type="button" data-pick="scam">Scam</button><button type="button" data-pick="safe">Safe</button></div>
+    <div class="verdict scam" hidden><b><span class="mark"></span>This is a scam.</b>Fake celebrity endorsements, often AI-made videos, are the bait for investment scams, the type Australians lose the most money to. A quick online search is not enough to check one. Look the company up on the Moneysmart Investor Alert List at <a href="https://moneysmart.gov.au">moneysmart.gov.au</a> and talk to someone you trust before you invest.</div>
+  </div>
+
+  <div class="q" data-answer="scam">
+    <p class="s">Your builder emails the invoice you were expecting, with a note that their bank details have changed. When you enter the new details, your banking app warns that the account name does not match.</p>
+    <div class="btns"><button type="button" data-pick="scam">Scam</button><button type="button" data-pick="safe">Safe</button></div>
+    <div class="verdict scam" hidden><b><span class="mark"></span>Treat this as a scam until you have checked.</b>Changed bank details are a key warning sign of a payment redirection scam, and the email may come from the builder's own hacked account. Do not pay yet. Ring the builder on a number you already have. The one in the email may be the scammer's. Take your bank's name-match warning seriously.</div>
+  </div>
+</section>
+
+<style>
+.check{display:flex;flex-direction:column;gap:14px}
+.prog{display:flex;align-items:center;gap:12px;font-weight:700;font-variant-numeric:tabular-nums}
+.bar{flex:1;height:12px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--safe);transition:width .25s}
+.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.list li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.list input{width:26px;height:26px;margin:2px 0 0;accent-color:var(--safe);cursor:pointer}
+.list summary{font-weight:700;cursor:pointer}
+.list details p{color:var(--muted);margin-top:8px}
+.list li.done summary{text-decoration:line-through;color:var(--muted)}
+</style>
+<section class="check" aria-labelledby="check-h">
+  <p class="tag">Protect</p>
+  <h2 id="check-h">Eight things to do this week</h2>
+  <p class="lead">The first four are the Australian Cyber Security Centre's core advice for households. Leaked details stay in circulation for years, so these matter even if you think you have nothing worth stealing. Tick each one off as you go. Tap a line for the how. Your ticks stay on this device.</p>
+  <div class="prog"><span id="count" role="status">0 of 8 done</span><div class="bar" aria-hidden="true"><i id="fill"></i></div></div>
+  <ul class="list">
+    <li><input type="checkbox" id="c3" aria-label="Done: turn on multi-factor authentication"><details><summary>Turn on multi-factor authentication</summary><p>Start with your email, because anyone who controls it can reset your other passwords. Then do banking, myGov and social media. Choose a passkey or an authenticator app where you can. Text-message codes are the weakest kind, but still much better than a password alone.</p></details></li>
+    <li><input type="checkbox" id="c2" aria-label="Done: use a passkey or a long passphrase on every account"><details><summary>Use a passkey or a long passphrase on every account</summary><p>Where a site offers a passkey, take it. Everywhere else, use a passphrase of four or more random words, at least 15 characters, and never reuse one. A password manager creates and remembers them for you.</p></details></li>
+    <li><input type="checkbox" id="c4" aria-label="Done: switch on automatic updates"><details><summary>Switch on automatic updates</summary><p>Do this on your phone, computer, browser and apps. Updates close the security holes criminals use. Replace any device that no longer receives them.</p></details></li>
+    <li><input type="checkbox" id="c9" aria-label="Done: back up your photos and files"><details><summary>Back up your photos and files</summary><p>Use a cloud service, an external drive, or both, and set it to run automatically. Check now and then that you can get a file back.</p></details></li>
+    <li><input type="checkbox" id="c5" aria-label="Done: turn on alerts in your banking app"><details><summary>Turn on alerts in your banking app</summary><p>Ask for a notification on every transaction so you see a problem within minutes. When you pay a new BSB and account number, many banks now show whether the account name matches. Stop if it doesn't.</p></details></li>
+    <li><input type="checkbox" id="c7" aria-label="Done: agree on a family safe word"><details><summary>Agree on a family safe word</summary><p>Choose a word only your family knows and share it in person, not by message. If someone who sounds like family rings asking for money, ask for the word. No word, no money. Then ring them on the number you have saved.</p></details></li>
+    <li><input type="checkbox" id="c1" aria-label="Done: check whether your details have leaked"><details><summary>Check whether your details have leaked</summary><p>Type your email address into <a href="https://haveibeenpwned.com">haveibeenpwned.com</a>. It is free. Change the password on any account it lists, and anywhere else you used that password. A clean result doesn't prove you are in the clear, so the other habits still matter.</p></details></li>
+    <li><input type="checkbox" id="c10" aria-label="Done: guard your mobile number"><details><summary>Guard your mobile number</summary><p>A criminal who takes over your number receives your security codes. Delete old emails that have your licence or passport attached. If your phone suddenly shows "SOS only" or loses service for no reason, ring your telco from another phone straight away, then your bank.</p></details></li>
+  </ul>
+</section>
+
+<style>
+.slip{display:flex;flex-direction:column;gap:14px}
+.slip ol{margin:0;padding:18px 18px 18px 2.6em;display:flex;flex-direction:column;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.slip ol li::marker{font-family:var(--display);font-weight:800}
+.note{border-left:5px solid var(--signal);padding-left:12px}
+</style>
+<section class="slip" aria-labelledby="slip-h">
+  <p class="tag">Protect</p>
+  <h2 id="slip-h">If something goes wrong, act fast</h2>
+  <p class="lead">Being scammed can happen to anyone. What you do in the next hour makes the difference.</p>
+  <ol>
+    <li><strong>Call your bank straight away.</strong> Use the number on your card or in its app. Ask them to stop any payments and secure your accounts.</li>
+    <li><strong>Cut contact.</strong> Stop replying and send no more money, whatever they threaten or promise.</li>
+    <li><strong>Lock your accounts.</strong> On a device you trust, change your email password first, then banking and other key accounts. Sign out of all other sessions and turn on multi-factor authentication.</li>
+    <li><strong>Clean the device.</strong> If you installed an app or let someone connect, disconnect the device from the internet, remove the app and run a security scan. If in doubt, have a reputable technician check it before you bank on it again.</li>
+    <li><strong>Report it.</strong> Tell Scamwatch so others are warned, and report to police online through ReportCyber. Both are listed below.</li>
+    <li><strong>Get free help.</strong> IDCARE's case managers help you plan your recovery at no cost. If identity documents were exposed, ask Equifax or Experian for a free ban on your credit report and to pass your request to the other credit reporting bodies. It lasts 21 days and can be extended. The official forms are listed at <a href="https://www.oaic.gov.au/privacy/credit-reporting/fraud-and-your-credit-report">oaic.gov.au</a>.</li>
+    <li><strong>Expect a second attempt.</strong> One in three scam victims is scammed more than once. Anyone who contacts you offering to get your money back is very likely the next scam.</li>
+  </ol>
+  <p class="note"><strong>Only tapped a link?</strong> On an up-to-date phone or computer, opening a page rarely does damage by itself. The harm usually comes from typing in details, approving a prompt or installing something. Close the page. If a file downloaded, delete it without opening it and run a security scan.</p>
+  <p class="note"><strong>Told your details were in a data breach?</strong> Go to the organisation's website yourself to confirm the notice is real. Change that password, turn on multi-factor authentication, and expect scam messages that use your real name and details.</p>
+</section>
+
+<style>
+.contacts{display:flex;flex-direction:column;gap:14px}
+.contacts dl{margin:0;border-bottom:1px solid var(--line)}
+.contacts .row{display:grid;gap:2px;padding:12px 0;border-top:1px solid var(--line)}
+.contacts dt{font-weight:700}
+.contacts dd{margin:0}
+.contacts .num{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.contacts .what{display:block;color:var(--muted)}
+@media (min-width:640px){.contacts .row{grid-template-columns:15rem 1fr;gap:18px}}
+</style>
+<section class="contacts" aria-labelledby="contacts-h">
+  <h2 id="contacts-h">Who to contact in Australia</h2>
+  <dl>
+    <div class="row"><dt>Your bank</dt><dd>The number on your card or in its app<span class="what">Your first call, at any hour. Ask them to stop payments.</span></dd></div>
+    <div class="row"><dt>IDCARE</dt><dd><a class="num" href="tel:1800595160">1800 595 160</a> · <a href="https://www.idcare.org">idcare.org</a><span class="what">Free help after a scam, identity theft or a hacked account.</span></dd></div>
+    <div class="row"><dt>Scamwatch</dt><dd><a href="https://www.scamwatch.gov.au/report-a-scam">scamwatch.gov.au/report-a-scam</a><span class="what">Report any scam, even one you spotted in time. Reports are used to warn others.</span></dd></div>
+    <div class="row"><dt>ReportCyber</dt><dd><a href="https://www.cyber.gov.au/report-and-recover/report">cyber.gov.au</a> · <a class="num" href="tel:1300292371">1300 292 371</a><span class="what">Report cybercrime to police online. The phone hotline, 1300 CYBER1, is open 24 hours.</span></dd></div>
+    <div class="row"><dt>Services Australia Scams and Identity Theft Helpdesk</dt><dd><a class="num" href="tel:1800941126">1800 941 126</a><span class="what">For myGov, Centrelink and Medicare scams. Weekdays, 8 am to 5 pm.</span></dd></div>
+    <div class="row"><dt>Australian Financial Complaints Authority</dt><dd><a href="https://www.afca.org.au/make-a-complaint">afca.org.au</a><span class="what">If you are unhappy with how your bank responded.</span></dd></div>
+    <div class="row"><dt>Lifeline and Beyond Blue</dt><dd><a class="num" href="tel:131114">13 11 14</a> · <a class="num" href="tel:1300224636">1300 22 4636</a><span class="what">Support at any hour if a scam has left you struggling.</span></dd></div>
+    <div class="row"><dt>Emergency</dt><dd><a class="num" href="tel:000">000</a><span class="what">If you are in danger.</span></dd></div>
+  </dl>
+</section>
+
+<style>
+.foot{border-top:2px solid var(--ink);padding-top:18px;display:flex;flex-direction:column;gap:12px}
+.foot small{color:var(--muted);font-size:.85rem}
+</style>
+<footer class="foot">
+  <p><strong>Please pass this on,</strong> especially to parents and grandparents. Scams lose their power when families talk about them.</p>
+  <p>Don't take this flyer's links on trust either. You can type any address shown here into your browser yourself.</p>
+  <p><strong>Where this advice comes from.</strong> Public guidance from the National Anti-Scam Centre's <a href="https://www.scamwatch.gov.au">Scamwatch</a>, the Australian Signals Directorate's <a href="https://www.cyber.gov.au">Australian Cyber Security Centre</a>, the <a href="https://www.acma.gov.au">Australian Communications and Media Authority</a>, the <a href="https://www.oaic.gov.au">Office of the Australian Information Commissioner</a>, ASIC's <a href="https://moneysmart.gov.au">Moneysmart</a>, the <a href="https://www.ausbanking.org.au">Australian Banking Association</a> and <a href="https://www.idcare.org">IDCARE</a>.</p>
+  <small>Reviewed 11 December 2026. Phone numbers and web addresses were checked on that date and can change. This is general information for family and friends. It is not professional, legal or financial advice, and it was not produced or endorsed by the organisations named.</small>
+</footer>
+
+</main>
+<style>
+@media print{
+  body{font-size:11pt}
+  main{max-width:none;padding:0;gap:22px}
+  .btns,.prog,.score,.list input{display:none}
+  .list li{display:block}
+  .verdict[hidden]{display:block}
+  .q,.list li,.never li,.slip ol li,.contacts .row,.note{break-inside:avoid}
+}
+</style>
+<script>
+(function(){
+  /* Checklist: ticks are kept in this browser only. Ids are stable so saved ticks stay on the same items. */
+  var KEY='family-scam-checklist-v1';
+  var boxes=[].slice.call(document.querySelectorAll('.list input'));
+  var saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){}
+  function render(){
+    var n=0;
+    boxes.forEach(function(b){b.closest('li').classList.toggle('done',b.checked);if(b.checked)n++});
+    document.getElementById('count').textContent=n+' of '+boxes.length+' done';
+    document.getElementById('fill').style.width=(n/boxes.length*100)+'%';
+  }
+  boxes.forEach(function(b){
+    b.checked=!!saved[b.id];
+    b.addEventListener('change',function(){
+      saved[b.id]=b.checked;
+      try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}
+      render();
+    });
+  });
+  render();
+
+  /* Quiz: nothing is stored. */
+  var cards=[].slice.call(document.querySelectorAll('.q'));
+  var score=document.getElementById('score');
+  function tally(){
+    var done=0,right=0;
+    cards.forEach(function(q){if(q.dataset.picked){done++;if(q.dataset.picked===q.dataset.answer)right++}});
+    score.textContent=done<cards.length
+      ? done+' of '+cards.length+' answered.'
+      : 'All '+cards.length+' answered. You got '+right+' right.';
+  }
+  cards.forEach(function(q){
+    var v=q.querySelector('.verdict');
+    q.querySelectorAll('button').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        q.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===btn?'true':'false')});
+        q.dataset.picked=btn.dataset.pick;
+        v.querySelector('.mark').textContent=(btn.dataset.pick===q.dataset.answer?'Correct. ':'Not quite. ');
+        v.hidden=false;
+        tally();
+      });
+    });
+  });
+
+  /* Printing from a browser: open every "how" so the paper copy is complete. */
+  var closed=[];
+  window.addEventListener('beforeprint',function(){
+    closed=[].slice.call(document.querySelectorAll('details:not([open])'));
+    closed.forEach(function(d){d.open=true});
+  });
+  window.addEventListener('afterprint',function(){
+    closed.forEach(function(d){d.open=false});closed=[];
+  });
+})();
+</script>
+</body>
+</html>
